@@ -1552,6 +1552,149 @@
    "fecha": "2026-12-09T13:02:00.000Z",
    "edicion": "2026-12-15",
    "traido": "2026-12-15T17:41:28.316Z"
+  },
+  "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less": {
+   "id": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+   "url": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+   "titulo": "Structural limits",
+   "resumen": "AlphaFold is AI’s greatest gift to science. But predicting a protein’s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/9cc3d019-dc01-4329-9bc8-1da0389ad176/essay-f0304434-protein_illustration.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-15T11:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious": {
+   "id": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+   "url": "https://aeon.co/videos/why-scientists-are-asking-a-once-taboo-question-are-plants-conscious",
+   "titulo": "Do forests feel?",
+   "resumen": "From family networks to the wisdom of age, the study of plant intelligence is now testing the limits of Western science - by Aeon Video Watch on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/f5c28046-1ff7-4907-ae9c-ec1897f976b4/do-forests-feel-landscape-1.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-14T11:01:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america": {
+   "id": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+   "url": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+   "titulo": "Liberal absolutism",
+   "resumen": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/e1f68967-2b8b-4849-8a1c-c867b8b966b1/essay-hup_hartz_louis_no_2.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-14T11:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us": {
+   "id": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+   "url": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+   "titulo": "The vindication of Ernst Mach?",
+   "resumen": "Is physics meant to describe reality – or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/00c6631c-525e-4c54-a014-98da6b217e46/essay-nn11553628.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-11T11:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one": {
+   "id": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+   "url": "https://aeon.co/videos/step-inside-a-himalayan-monastery-where-work-and-prayer-become-one",
+   "titulo": "Ani",
+   "resumen": "To help the dead in their journey to reincarnation, these Tibetan nuns work, pray, and keep a light burning day and night - by Aeon Video Watch on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/aae7acb0-afc9-420b-94c8-71b1228e0fc8/ani-landscape-1-v2.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-10T11:01:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have": {
+   "id": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+   "url": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+   "titulo": "Our vital systems",
+   "resumen": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they’re failing - by Nathalie Pettorelli Read on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/be13b049-9b42-4189-8f6c-32194a98245d/essay-panos_00292351.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-10T11:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration": {
+   "id": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+   "url": "https://aeon.co/videos/why-did-we-avoid-once-lush-landscapes-a-new-theory-of-human-migration",
+   "titulo": "The mystery of ‘Green Arabia’",
+   "resumen": "This ‘Empty Quarter’ of the world is teaching us that ancient humans were looking for more than just the right climate - by Aeon Video Watch on Aeon",
+   "imagen": "https://images.aeonmedia.co/images/406323d8-dcc0-4c48-b949-beac5d98b70a/the-mystery-of-green-arabia-landscape-1.jpg?width=1200&quality=75&format=auto",
+   "blog": "aeon",
+   "fecha": "2026-12-09T11:01:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://e-flux.com/criticism/6782508/peter-wollen-s-arrows-of-desire": {
+   "id": "https://e-flux.com/criticism/6782508/peter-wollen-s-arrows-of-desire",
+   "url": "https://www.e-flux.com/criticism/6782508/peter-wollen-s-arrows-of-desire",
+   "titulo": "Peter Wollen’s Arrows of Desire",
+   "resumen": "The first thing you notice reading Peter Wollen’s work is his obsessive knowledge of film history, derived from the repertories and cine-clubs he frequented as a youth in London and Paris (he recalls seeing Breathless on five consecutive nights when it premiered in 1960). He…",
+   "imagen": "https://images-eflux.b-cdn.net/assets/d174409b-326a-4b8d-8461-b9b0d2986ad8",
+   "blog": "eflux",
+   "fecha": "2026-12-15T00:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://e-flux.com/notes/6783586/against-a-single-image-of-brazil-the-anticolonial-nature-of-videobrasil-s-collection": {
+   "id": "https://e-flux.com/notes/6783586/against-a-single-image-of-brazil-the-anticolonial-nature-of-videobrasil-s-collection",
+   "url": "https://www.e-flux.com/notes/6783586/against-a-single-image-of-brazil-the-anticolonial-nature-of-videobrasil-s-collection",
+   "titulo": "Against a Single Image of Brazil: The Anticolonial Nature of Videobrasil’s Collection",
+   "resumen": "Ezra Wube, Hidirtina / Sisters (still), 2018. Courtesy of the Videobrasil Archive. This week in Film Notes, we publish an essay by Fabio Cypriano on the history of video art in Brazil and the formation of the Videobrasil Collection. The eight works discussed in the essay are…",
+   "imagen": "https://images-eflux.b-cdn.net/assets/61e495db-bc5c-4274-a471-64b3036b90c0",
+   "blog": "eflux",
+   "fecha": "2026-12-14T00:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://e-flux.com/criticism/6782506/the-condition-of-being-near": {
+   "id": "https://e-flux.com/criticism/6782506/the-condition-of-being-near",
+   "url": "https://www.e-flux.com/criticism/6782506/the-condition-of-being-near",
+   "titulo": "“The Condition of Being Near”",
+   "resumen": "September 26, 2026–February 21, 2027 “ The Condition of Being Near ” aims to highlight “ cross-cultural networks emerging from the historical legacies of socio-political proximity and shared economic circumstances among Black, African, and Chinese diasporic alliances, ” with an…",
+   "imagen": "https://images-eflux.b-cdn.net/assets/1be2e39d-ce9a-4f03-b9e2-9f6bd03f79d0",
+   "blog": "eflux",
+   "fecha": "2026-12-12T05:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://e-flux.com/notes/6783585/stormy-weather-in-delhi": {
+   "id": "https://e-flux.com/notes/6783585/stormy-weather-in-delhi",
+   "url": "https://www.e-flux.com/notes/6783585/stormy-weather-in-delhi",
+   "titulo": "Stormy Weather in Delhi",
+   "resumen": "Protest at Jantar Mantar, Delhi, India, July 20, 2026. Photo by Joseph Lawrence. Courtesy of the artist. Over the past year, India’s “Cockroach Movement” has galvanized young people to take to the streets in numbers unprecedented in the country’s modern history, sparked by a…",
+   "imagen": "https://images-eflux.b-cdn.net/assets/e54fa661-7879-4594-a6e9-3cf79b85336c",
+   "blog": "eflux",
+   "fecha": "2026-12-11T05:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://e-flux.com/criticism/6782507/noor-abed-s-we-walk-in-our-sleep-and-mo-min-swaitat-s-palestinian-sound-archive": {
+   "id": "https://e-flux.com/criticism/6782507/noor-abed-s-we-walk-in-our-sleep-and-mo-min-swaitat-s-palestinian-sound-archive",
+   "url": "https://www.e-flux.com/criticism/6782507/noor-abed-s-we-walk-in-our-sleep-and-mo-min-swaitat-s-palestinian-sound-archive",
+   "titulo": "Noor Abed’s “we walk in our sleep المُتَجاوِزُون” and Mo’min Swaitat’s “Palestinian Sound Archive”",
+   "resumen": "November 12, 2026–January 10, 2027 It was during World War I that Sigmund Freud described mourning as a form of work, a performance to transform loss into pacification and acceptance. With hindsight, killing on an industrial scale helped to shape this universal theory of…",
+   "imagen": "https://images-eflux.b-cdn.net/assets/77b4c5d9-32b3-42b4-ae0e-6815cb645fca",
+   "blog": "eflux",
+   "fecha": "2026-12-10T05:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
+  },
+  "https://e-flux.com/notes/6783584/in-sincere-participation-everyday-censorship-in-the-chinese-artworld": {
+   "id": "https://e-flux.com/notes/6783584/in-sincere-participation-everyday-censorship-in-the-chinese-artworld",
+   "url": "https://www.e-flux.com/notes/6783584/in-sincere-participation-everyday-censorship-in-the-chinese-artworld",
+   "titulo": "In Sincere Participation: Everyday Censorship in the Chinese Artworld",
+   "resumen": "View of Qu Leilei, “Stars” art exhibition, 1979. Pen and ink drawings. Photo: Li Xiaobin. I work as an independent curator in China. The following events happened in 2025: an exhibition already deep into its production stages was abruptly called off; of the eight events in a…",
+   "imagen": "https://images-eflux.b-cdn.net/assets/7e497632-95aa-48d8-aa05-25f405cc6dbf",
+   "blog": "eflux",
+   "fecha": "2026-12-09T05:00:00.000Z",
+   "edicion": "2026-12-15",
+   "traido": "2026-12-15T18:52:23.393Z"
   }
  },
  "descartados": {

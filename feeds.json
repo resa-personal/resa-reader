@@ -65,6 +65,23 @@
       "excluir": []
     },
     {
+      "id": "eflux",
+      "nombre": "e-flux",
+      "url": "https://www.e-flux.com/feed.xml",
+      "color": "#4CC9F0",
+      "activo": true,
+      "excluir": ["/announcements/"],
+      "nota": "15 dic 2026: ~9 de cada 10 items del feed son 'announcements' (comunicados de galerías e instituciones, ~30 por día); se excluyen para que no tapen todo. Quedan criticism, notes, journal."
+    },
+    {
+      "id": "aeon",
+      "nombre": "Aeon",
+      "url": "https://aeon.co/feed.rss",
+      "color": "#7B6CF6",
+      "activo": true,
+      "excluir": []
+    },
+    {
       "id": "sandwich",
       "nombre": "Sandwich",
       "url": "https://www.sandwichmagazine.com/fillings?format=rss",

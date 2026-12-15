@@ -210,7 +210,8 @@ async function leerFeed(feed, maxDias, ahora) {
     // Sin este tope, un feed congelado (CG Channel, sep 2024) o la primera traída
     // meterían artículos de hace meses en la edición de hoy.
     if (fecha && !isNaN(fecha) && fecha.getTime() < limite) continue;
-    const titulo = sinHtml(texto(it.title));
+    // e-flux marca las cursivas con asteriscos de Markdown: "Peter Wollen’s *Arrows of Desire*".
+    const titulo = sinHtml(texto(it.title)).replace(/\*([^*\s][^*]*?)\*/g, '$1');
     out.push({
       id: normalizarUrl(link),
       url: link.trim(),

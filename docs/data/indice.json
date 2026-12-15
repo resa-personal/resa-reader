@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-15T17:41:36.131Z",
+ "generado": "2026-12-15T18:52:25.025Z",
  "ultimaEdicion": "2026-12-15",
  "dias": [
   {
    "fecha": "2026-12-15",
-   "n": 119
+   "n": 132
   },
   {
    "fecha": "2026-12-06",
@@ -55,6 +55,18 @@
    "activo": true
   },
   {
+   "id": "eflux",
+   "nombre": "e-flux",
+   "color": "#4CC9F0",
+   "activo": true
+  },
+  {
+   "id": "aeon",
+   "nombre": "Aeon",
+   "color": "#7B6CF6",
+   "activo": true
+  },
+  {
    "id": "sandwich",
    "nombre": "Sandwich",
    "color": "#D4A373",
@@ -75,17 +87,31 @@
  ],
  "reporte": [
   {
+   "id": "aeon",
+   "ok": true,
+   "enFeed": 7,
+   "nuevos": 7,
+   "error": null
+  },
+  {
+   "id": "eflux",
+   "ok": true,
+   "enFeed": 6,
+   "nuevos": 6,
+   "error": null
+  },
+  {
    "id": "huck",
    "ok": true,
-   "enFeed": 5,
-   "nuevos": 5,
+   "enFeed": 0,
+   "nuevos": 0,
    "error": null
   },
   {
    "id": "inverse",
    "ok": true,
    "enFeed": 48,
-   "nuevos": 48,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -106,14 +132,14 @@
    "id": "nowness",
    "ok": true,
    "enFeed": 4,
-   "nuevos": 4,
+   "nuevos": 0,
    "error": null
   },
   {
    "id": "pitchfork",
    "ok": true,
    "enFeed": 30,
-   "nuevos": 30,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -126,8 +152,8 @@
   {
    "id": "thefader",
    "ok": true,
-   "enFeed": 13,
-   "nuevos": 13,
+   "enFeed": 12,
+   "nuevos": 0,
    "error": null
   }
  ]
