@@ -11,50 +11,6 @@
       "excluir": []
     },
     {
-      "id": "colossal",
-      "nombre": "Colossal",
-      "url": "https://www.thisiscolossal.com/feed/",
-      "color": "#E0A526",
-      "activo": true,
-      "excluir": []
-    },
-    {
-      "id": "80level",
-      "nombre": "80 Level",
-      "url": "https://80.lv/feed/",
-      "color": "#7B4CE0",
-      "activo": true,
-      "excluir": []
-    },
-    {
-      "id": "blendernation",
-      "nombre": "Blender Nation",
-      "url": "https://feeds.feedburner.com/Blendernation",
-      "color": "#F07B2A",
-      "activo": true,
-      "excluir": []
-    },
-    {
-      "id": "creativebloq",
-      "nombre": "Creative Bloq",
-      "url": "https://www.creativebloq.com/feeds.xml",
-      "color": "#0FA37F",
-      "activo": true,
-      "excluir": [
-        "/deals/",
-        "/buying-guides/"
-      ]
-    },
-    {
-      "id": "cgchannel",
-      "nombre": "CG Channel",
-      "url": "https://www.cgchannel.com/feed/",
-      "color": "#3A86FF",
-      "activo": true,
-      "excluir": [],
-      "nota": "4 dic 2026: el feed responde pero está congelado en sep 2024; con maxDiasAntiguedad no aporta nada hasta encontrar otro feed."
-    },
-    {
       "id": "lwlies",
       "nombre": "Little White Lies",
       "url": "https://www.lwlies.com/",
@@ -66,15 +22,74 @@
       "patron": "^https://www\\.lwlies\\.com/(reviews|features|interviews|this-just-in|deep-cuts|in-praise-of|festivals)/[^/?#]+$"
     },
     {
-      "id": "brandnew",
-      "nombre": "Brand New",
-      "url": "https://www.underconsideration.com/brandnew/",
-      "color": "#D81E5B",
+      "id": "pitchfork",
+      "nombre": "Pitchfork",
+      "url": "https://pitchfork.com/feed/rss",
+      "color": "#FB8500",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "thefader",
+      "nombre": "The FADER",
+      "url": "https://www.thefader.com/feed.rss",
+      "color": "#8AC926",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "huck",
+      "nombre": "Huck",
+      "url": "https://www.huckmag.com/",
+      "color": "#FFD60A",
       "activo": true,
       "excluir": [],
-      "nota": "Feed con error 500 (4 dic 2026): se lee la portada. Sin resumen: el texto es para suscriptores.",
+      "nota": "Sin feed (15 dic 2026: /feed y /rss no existen en su sitio nuevo): se lee la portada.",
       "tipo": "portada",
-      "patron": "^https://www\\.underconsideration\\.com/brandnew/archives/[a-z0-9_]+\\.php$"
+      "patron": "^https://www\\.huckmag\\.com/article/[^/?#]+$"
+    },
+    {
+      "id": "nowness",
+      "nombre": "NOWNESS",
+      "url": "https://www.nowness.com/rss",
+      "color": "#FF4FA3",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "inverse",
+      "nombre": "Inverse",
+      "url": "https://www.inverse.com/rss",
+      "color": "#3A86FF",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "sandwich",
+      "nombre": "Sandwich",
+      "url": "https://www.sandwichmagazine.com/fillings?format=rss",
+      "color": "#D4A373",
+      "activo": true,
+      "excluir": [],
+      "nota": "15 dic 2026: el feed anda, pero lo último publicado en la web es de mayo 2024; no aporta hasta que vuelvan a publicar."
+    },
+    {
+      "id": "showstudio",
+      "nombre": "SHOWstudio",
+      "url": "https://www.showstudio.com/",
+      "color": "#ADB5BD",
+      "activo": false,
+      "excluir": [],
+      "nota": "15 dic 2026: apagado. Sin feed, y el sitio frena a los lectores automáticos con un desafío anti-robots (AWS WAF); no se esquiva."
+    },
+    {
+      "id": "dis",
+      "nombre": "DIS",
+      "url": "https://dis.art/",
+      "color": "#9D4EDD",
+      "activo": false,
+      "excluir": [],
+      "nota": "15 dic 2026: apagado. El sitio está caído (error de su servidor, Heroku 'Application Error'); volver a probar."
     }
   ]
 }

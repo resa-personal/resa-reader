@@ -1,14 +1,14 @@
 {
- "generado": "2026-12-15T17:26:35.689Z",
+ "generado": "2026-12-15T17:41:36.131Z",
  "ultimaEdicion": "2026-12-15",
  "dias": [
   {
    "fecha": "2026-12-15",
-   "n": 94
+   "n": 119
   },
   {
    "fecha": "2026-12-06",
-   "n": 88
+   "n": 22
   }
  ],
  "feeds": [
@@ -19,103 +19,115 @@
    "activo": true
   },
   {
-   "id": "colossal",
-   "nombre": "Colossal",
-   "color": "#E0A526",
-   "activo": true
-  },
-  {
-   "id": "80level",
-   "nombre": "80 Level",
-   "color": "#7B4CE0",
-   "activo": true
-  },
-  {
-   "id": "blendernation",
-   "nombre": "Blender Nation",
-   "color": "#F07B2A",
-   "activo": true
-  },
-  {
-   "id": "creativebloq",
-   "nombre": "Creative Bloq",
-   "color": "#0FA37F",
-   "activo": true
-  },
-  {
-   "id": "cgchannel",
-   "nombre": "CG Channel",
-   "color": "#3A86FF",
-   "activo": true
-  },
-  {
    "id": "lwlies",
    "nombre": "Little White Lies",
    "color": "#1B998B",
    "activo": true
   },
   {
-   "id": "brandnew",
-   "nombre": "Brand New",
-   "color": "#D81E5B",
+   "id": "pitchfork",
+   "nombre": "Pitchfork",
+   "color": "#FB8500",
    "activo": true
+  },
+  {
+   "id": "thefader",
+   "nombre": "The FADER",
+   "color": "#8AC926",
+   "activo": true
+  },
+  {
+   "id": "huck",
+   "nombre": "Huck",
+   "color": "#FFD60A",
+   "activo": true
+  },
+  {
+   "id": "nowness",
+   "nombre": "NOWNESS",
+   "color": "#FF4FA3",
+   "activo": true
+  },
+  {
+   "id": "inverse",
+   "nombre": "Inverse",
+   "color": "#3A86FF",
+   "activo": true
+  },
+  {
+   "id": "sandwich",
+   "nombre": "Sandwich",
+   "color": "#D4A373",
+   "activo": true
+  },
+  {
+   "id": "showstudio",
+   "nombre": "SHOWstudio",
+   "color": "#ADB5BD",
+   "activo": false
+  },
+  {
+   "id": "dis",
+   "nombre": "DIS",
+   "color": "#9D4EDD",
+   "activo": false
   }
  ],
  "reporte": [
   {
-   "id": "80level",
+   "id": "huck",
    "ok": true,
-   "enFeed": 10,
-   "nuevos": 10,
+   "enFeed": 5,
+   "nuevos": 5,
    "error": null
   },
   {
-   "id": "blendernation",
+   "id": "inverse",
    "ok": true,
-   "enFeed": 10,
-   "nuevos": 10,
-   "error": null
-  },
-  {
-   "id": "brandnew",
-   "ok": true,
-   "enFeed": 15,
-   "nuevos": 15,
-   "error": null
-  },
-  {
-   "id": "cgchannel",
-   "ok": true,
-   "enFeed": 10,
-   "nuevos": 10,
-   "error": null
-  },
-  {
-   "id": "colossal",
-   "ok": true,
-   "enFeed": 10,
-   "nuevos": 10,
-   "error": null
-  },
-  {
-   "id": "creativebloq",
-   "ok": true,
-   "enFeed": 20,
-   "nuevos": 20,
+   "enFeed": 48,
+   "nuevos": 48,
    "error": null
   },
   {
    "id": "itsnicethat",
    "ok": true,
    "enFeed": 16,
-   "nuevos": 16,
+   "nuevos": 0,
    "error": null
   },
   {
    "id": "lwlies",
    "ok": true,
-   "enFeed": 3,
-   "nuevos": 3,
+   "enFeed": 0,
+   "nuevos": 0,
+   "error": null
+  },
+  {
+   "id": "nowness",
+   "ok": true,
+   "enFeed": 4,
+   "nuevos": 4,
+   "error": null
+  },
+  {
+   "id": "pitchfork",
+   "ok": true,
+   "enFeed": 30,
+   "nuevos": 30,
+   "error": null
+  },
+  {
+   "id": "sandwich",
+   "ok": true,
+   "enFeed": 0,
+   "nuevos": 0,
+   "error": null
+  },
+  {
+   "id": "thefader",
+   "ok": true,
+   "enFeed": 13,
+   "nuevos": 13,
    "error": null
   }
  ]

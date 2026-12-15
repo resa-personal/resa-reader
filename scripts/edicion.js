@@ -38,6 +38,15 @@ const publico = a => ({ id: a.id, url: a.url, titulo: a.titulo, resumen: a.resum
   const t0 = Date.now();
   const r = await traerEdicion(config, leerJson(F_ARCHIVO, null));
 
+  // Un blog borrado de feeds.json se va del sitio con todos sus artículos, también de días
+  // pasados (pedido de René, 15 dic 2026, al cambiar la lista de blogs). Uno apagado con
+  // activo:false NO se borra: solo deja de traer cosas nuevas.
+  const conocidos = new Set(config.feeds.map(f => f.id));
+  let borrados = 0;
+  for (const [id, a] of Object.entries(r.archivo.articulos)) {
+    if (!conocidos.has(a.blog)) { delete r.archivo.articulos[id]; borrados++; }
+  }
+
   escribir(F_ARCHIVO, r.archivo, 1);
 
   const porDia = {};
@@ -47,6 +56,10 @@ const publico = a => ({ id: a.id, url: a.url, titulo: a.titulo, resumen: a.resum
   for (const f of fechas) {
     const arts = porDia[f].sort((a, b) => (b.fecha || b.traido).localeCompare(a.fecha || a.traido)).map(publico);
     if (escribir(path.join(D_DIAS, f + '.json'), arts)) tocados++;
+  }
+  // Un día que se quedó sin artículos (porque eran todos de blogs borrados) se va también.
+  for (const f of fs.existsSync(D_DIAS) ? fs.readdirSync(D_DIAS) : []) {
+    if (/^\d{4}-\d{2}-\d{2}\.json$/.test(f) && !porDia[f.slice(0, 10)]) { fs.unlinkSync(path.join(D_DIAS, f)); tocados++; }
   }
 
   escribir(path.join(D_DATA, 'indice.json'), {
@@ -58,7 +71,7 @@ const publico = a => ({ id: a.id, url: a.url, titulo: a.titulo, resumen: a.resum
   }, 1);
 
   const seg = ((Date.now() - t0) / 1000).toFixed(1);
-  console.log(`Edición ${r.edicion}: ${r.nuevos} artículos nuevos en ${seg} s` + (r.sinImagen ? ` (${r.sinImagen} sin imagen)` : '') + ` · ${tocados} día(s) actualizados`);
+  console.log(`Edición ${r.edicion}: ${r.nuevos} artículos nuevos en ${seg} s` + (r.sinImagen ? ` (${r.sinImagen} sin imagen)` : '') + ` · ${tocados} día(s) actualizados` + (borrados ? ` · ${borrados} de blogs borrados` : ''));
   for (const f of r.reporte) console.log(`  ${f.ok ? '✓' : '✗'} ${f.id.padEnd(14)} ${f.ok ? `${f.nuevos} nuevos de ${f.enFeed}` : f.error}`);
 
   // Que la Action se marque en rojo solo si no se pudo leer NINGÚN blog (algo grave);
