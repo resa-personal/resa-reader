@@ -37,18 +37,20 @@ button{font:inherit;color:inherit}
 
 /* ---------- cabecera ---------- */
 .mast{padding:calc(14px + env(safe-area-inset-top)) var(--pad) 0}
-.mast-top{display:flex;align-items:center;justify-content:space-between;gap:12px;font-family:var(--mono);font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);border-bottom:1px solid var(--ink);padding-bottom:10px}
+.mast-top{display:flex;align-items:center;justify-content:space-between;gap:12px;border-bottom:1px solid var(--ink);padding-bottom:14px}
 .mast-top .acciones{display:flex;gap:6px;align-items:center}
+/* Sin título (pedido de René, 15 dic 2026): arriba solo la fecha y la hora de la última actualización. */
+.cuando{display:flex;align-items:baseline;flex-wrap:wrap;column-gap:16px;row-gap:4px;min-width:0}
+.cuando .fecha{font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(22px,2.4vw,30px);line-height:1.1;letter-spacing:-.015em;font-variation-settings:"opsz" 72}
+.cuando .fecha::first-letter{text-transform:uppercase}
+.cuando .act{font-family:var(--mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--ink-soft);white-space:nowrap}
+.cuando .act.viejo{color:#E0A340}
 .btn{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--rule);background:transparent;border-radius:999px;padding:7px 14px;cursor:pointer;font-family:var(--sans);font-size:14px;letter-spacing:0;text-transform:none;color:var(--ink);transition:background .15s,border-color .15s}
 .btn:hover{border-color:var(--ink)}
 .btn[aria-pressed="true"]{background:var(--ink);color:var(--paper);border-color:var(--ink)}
 .btn.icono{padding:7px 9px}
 .btn svg{width:16px;height:16px;flex:none}
 .btn .n{font-family:var(--mono);font-size:12px;opacity:.8}
-.titular{display:flex;align-items:flex-end;justify-content:space-between;gap:24px;padding:18px 0 22px;border-bottom:1px solid var(--rule)}
-.titular h1{margin:0;font-family:var(--serif);font-weight:300;font-size:clamp(44px, 9vw, 112px);line-height:.9;letter-spacing:-.035em;font-variation-settings:"opsz" 144}
-.titular h1 em{font-style:italic;font-weight:400}
-.titular .sub{font-family:var(--serif);font-style:italic;font-size:clamp(16px,1.6vw,20px);color:var(--ink-soft);text-align:right;max-width:28ch;padding-bottom:6px}
 
 /* ---------- filtros ---------- */
 .filtros{position:sticky;top:0;z-index:5;background:color-mix(in srgb, var(--paper) 92%, transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--rule)}
@@ -135,11 +137,9 @@ main{padding:0 var(--pad) 64px}
 footer{padding:24px var(--pad) calc(32px + env(safe-area-inset-bottom));font-family:var(--mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-faint);border-top:1px solid var(--rule);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
 @media (max-width:640px){
-  .titular{flex-direction:column;align-items:flex-start;gap:8px;padding:14px 0 16px}
-  .titular .sub{text-align:left}
+  .cuando{flex-direction:column;align-items:flex-start}
   .dia-head{flex-direction:column;align-items:flex-start;gap:6px}
   .dia-head h2 em{display:block;font-size:.62em;margin-top:4px}
-  .mast-top .marca-larga{display:none}
   .btn .txt{display:none}
   .card p{font-size:15px}
 }
@@ -150,17 +150,13 @@ footer{padding:24px var(--pad) calc(32px + env(safe-area-inset-bottom));font-fam
 
 <header class="mast">
   <div class="mast-top">
-    <span>Lector <span class="marca-larga">· edición diaria 6:30</span></span>
+    <div class="cuando"><span class="fecha" id="h-fecha"></span><span class="act" id="h-act"></span></div>
     <div class="acciones">
       <button class="btn" id="b-guardados" aria-pressed="false">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M6 3.5h12v17l-6-4.2-6 4.2z"/></svg>
         <span class="txt">Leer después</span><span class="n" id="n-guardados">0</span>
       </button>
     </div>
-  </div>
-  <div class="titular">
-    <h1 id="h-titulo">La <em>edición</em></h1>
-    <div class="sub" id="h-sub"></div>
   </div>
 </header>
 
@@ -278,18 +274,14 @@ function render() {
   $('#n-guardados').textContent = S.totalGuardados;
 
   if (S.vista === 'guardados') {
-    $('#h-titulo').innerHTML = 'Para leer <em>después</em>';
-    $('#h-sub').textContent = S.guardados.length ? `${S.guardados.length} guardado${S.guardados.length === 1 ? '' : 's'}, sin vencimiento` : '';
     renderFiltros(S.guardados);
     const arts = filtrar(S.guardados);
     main.innerHTML = arts.length
-      ? `<section class="dia"><div class="dia-head"><h2>Guardados</h2><span class="cuenta">${arts.length} artículos</span></div>${grilla(arts)}</section>`
+      ? `<section class="dia"><div class="dia-head"><h2>Para leer <em>después</em></h2><span class="cuenta">${arts.length} guardado${arts.length === 1 ? '' : 's'}</span></div>${grilla(arts)}</section>`
       : `<div class="aviso">Nada guardado${S.filtro ? ' de este blog' : ' todavía'}.<small>Tocá el marcador de cualquier artículo para guardarlo acá.</small></div>`;
     return;
   }
 
-  $('#h-titulo').innerHTML = 'La <em>edición</em>';
-  $('#h-sub').textContent = S.vigente ? largoFecha(S.vigente) : '';
   const todos = S.dias.flatMap(d => d.articulos);
   renderFiltros(todos);
   let html = '';
@@ -331,27 +323,36 @@ async function cargarDias() {
   S.hayMas = INDICE.dias.length > S.dias.length;
 }
 
-// La edición "de hoy" existe desde las 6:30 de Lima (UTC-5 fijo); antes vale la de ayer.
-function edicionVigente() {
-  const l = new Date(Date.now() - 5 * 3600e3);
-  if (l.getUTCHours() * 60 + l.getUTCMinutes() < 6 * 60 + 30) l.setUTCDate(l.getUTCDate() - 1);
-  return l.toISOString().slice(0, 10);
+// "Hoy" = la fecha de Lima (UTC-5 fijo, sin horario de verano). Hasta el 15 dic 2026 el día
+// arrancaba a las 6:30, cuando había una sola edición diaria; ahora se actualiza cada hora.
+function hoyLima() { return new Date(Date.now() - 5 * 3600e3).toISOString().slice(0, 10); }
+
+// Arriba: la fecha de hoy y la hora de la última revisión de la Action (indice.generado).
+// Si pasaron más de 3 h, la hora sale en ámbar: la actualización automática se trabó.
+function cabecera() {
+  $('#h-fecha').textContent = largoFecha(S.vigente);
+  const gen = INDICE.generado ? new Date(INDICE.generado) : null;
+  const el = $('#h-act');
+  if (!gen) { el.textContent = ''; return; }
+  const hora = gen.toLocaleTimeString('es-PE', { timeZone: 'America/Lima', hour: 'numeric', minute: '2-digit', hour12: true });
+  const diaGen = new Date(gen.getTime() - 5 * 3600e3).toISOString().slice(0, 10);
+  const dia = diaGen === S.vigente ? '' : diaGen === restarDia(S.vigente) ? 'ayer ' : gen.toLocaleDateString('es-PE', { timeZone: 'America/Lima', day: 'numeric', month: 'short' }) + ' · ';
+  el.textContent = `Actualizado ${dia}${hora}`;
+  el.classList.toggle('viejo', Date.now() - gen > 3 * 3600e3);
 }
 
 function pie() {
-  const gen = INDICE.generado ? new Date(INDICE.generado) : null;
-  const cuando = gen ? gen.toLocaleString('es-PE', { timeZone: 'America/Lima', day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' }) : '—';
   const fallas = (INDICE.reporte || []).filter(f => !f.ok).map(f => (S.feeds[f.id] || { nombre: f.id }).nombre);
-  $('#f-der').textContent = `Actualizado ${cuando}` + (fallas.length ? ` · no se pudo leer: ${fallas.join(', ')}` : '');
+  $('#f-der').textContent = fallas.length ? `No se pudo leer: ${fallas.join(', ')}` : '';
 }
 
 async function iniciar() {
   try {
     INDICE = await api('data/indice.json');
-    S.vigente = edicionVigente();
+    S.vigente = hoyLima();
     S.totalGuardados = Object.keys(lsLeer()).length;
     for (const f of INDICE.feeds) S.feeds[f.id] = f;
-    $('#h-sub').textContent = largoFecha(S.vigente);
+    cabecera();
     await cargarDias();
     pie();
     render();

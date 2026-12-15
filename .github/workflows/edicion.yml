@@ -1,13 +1,15 @@
-# La edición diaria del lector.
-# Corre sola todos los días a las 6:30 de Lima (11:30 UTC; Perú no cambia de hora)
-# y también a mano: pestaña Actions → "Edición diaria" → "Run workflow".
-# GitHub no garantiza el minuto exacto: el horario fijo suele arrancar con 5 a 30 min de atraso.
+# Actualiza el lector.
+# Corre sola cada hora (en el minuto 17: a la hora en punto GitHub está más cargado y atrasa más)
+# y también a mano: pestaña Actions → "Actualización cada hora" → "Run workflow".
+# GitHub no garantiza el minuto exacto: suele arrancar con 5 a 30 min de atraso, y en horas
+# muy cargadas puede saltarse alguna corrida (la siguiente trae lo que faltó).
+# Hasta el 15 dic 2026 corría una vez al día, 6:30 de Lima ('30 11 * * *').
 
-name: Edición diaria
+name: Actualización cada hora
 
 on:
   schedule:
-    - cron: '30 11 * * *'
+    - cron: '17 * * * *'
   workflow_dispatch:
 
 # Permiso para hacer commit de los datos nuevos con el token propio de GitHub (sin secrets).
@@ -35,17 +37,21 @@ jobs:
       - name: Instalar dependencias
         run: npm ci
 
-      - name: Traer la edición
+      - name: Traer artículos nuevos
         run: node scripts/edicion.js
 
-      - name: Guardar la edición (commit)
+      # Hay commit en cada corrida aunque no haya artículos nuevos: indice.json guarda la hora
+      # de la última revisión, que el sitio muestra arriba ("Actualizado 1:17 p. m.").
+      - name: Guardar (commit)
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add datos docs/data
           if git diff --staged --quiet; then
-            echo "Sin artículos nuevos: no hay nada que guardar."
+            echo "Nada cambió: no hay nada que guardar."
           else
-            git commit -m "Edición $(TZ=America/Lima date +%F)"
+            git commit -m "Actualización $(TZ=America/Lima date '+%F %H:%M')"
+            # Por si entró otro commit mientras corría (un cambio de René desde su PC).
+            git pull --rebase -q
             git push
           fi

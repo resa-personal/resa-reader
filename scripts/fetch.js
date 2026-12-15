@@ -23,13 +23,11 @@ const parser = new XMLParser({
 function enLima(d) { return new Date((d || new Date()).getTime() - 5 * 3600e3); }
 function fechaLima(d) { return enLima(d).toISOString().slice(0, 10); }
 
-// La edición "de hoy" existe recién desde las 6:30 de Lima; antes de esa hora sigue
-// valiendo la de ayer (acordado con René: edición diaria 6:30).
+// Día al que va un artículo nuevo: la fecha de Lima en que se trajo. Hasta el 15 dic 2026 el
+// día arrancaba a las 6:30 (había UNA edición diaria a esa hora); con la actualización cada
+// hora, lo traído de madrugada ya es del día nuevo.
 function edicionVigente(ahora) {
-  const l = enLima(ahora);
-  const min = l.getUTCHours() * 60 + l.getUTCMinutes();
-  if (min < 6 * 60 + 30) l.setUTCDate(l.getUTCDate() - 1);
-  return l.toISOString().slice(0, 10);
+  return fechaLima(ahora);
 }
 
 // ---------- utilidades de texto ----------

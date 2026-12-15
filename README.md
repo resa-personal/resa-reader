@@ -1,7 +1,7 @@
 # resa-reader
 
-Lector diario de blogs curados. Una GitHub Action trae la edición todos los días a las 6:30 (Lima)
-y GitHub Pages la publica.
+Lector de blogs curados. Una GitHub Action trae los artículos nuevos cada hora
+y GitHub Pages los publica.
 
 - `feeds.json`: los blogs. Para sumar uno, copiá un bloque y cambiá id/nombre/url/color.
 - `scripts/`: el motor (`fetch.js`), el generador de la edición (`edicion.js`) y una vista previa local (`servir-local.js`).
