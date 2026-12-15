@@ -1,7 +1,11 @@
 {
- "generado": "2026-12-06T23:57:25.481Z",
- "ultimaEdicion": "2026-12-06",
+ "generado": "2026-12-15T17:26:35.689Z",
+ "ultimaEdicion": "2026-12-15",
  "dias": [
+  {
+   "fecha": "2026-12-15",
+   "n": 94
+  },
   {
    "fecha": "2026-12-06",
    "n": 88
@@ -82,8 +86,8 @@
   {
    "id": "cgchannel",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 10,
+   "nuevos": 10,
    "error": null
   },
   {
@@ -96,22 +100,22 @@
   {
    "id": "creativebloq",
    "ok": true,
-   "enFeed": 21,
-   "nuevos": 21,
+   "enFeed": 20,
+   "nuevos": 20,
    "error": null
   },
   {
    "id": "itsnicethat",
    "ok": true,
-   "enFeed": 13,
-   "nuevos": 13,
+   "enFeed": 16,
+   "nuevos": 16,
    "error": null
   },
   {
    "id": "lwlies",
    "ok": true,
-   "enFeed": 9,
-   "nuevos": 9,
+   "enFeed": 3,
+   "nuevos": 3,
    "error": null
   }
  ]
