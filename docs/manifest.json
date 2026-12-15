@@ -1,0 +1,13 @@
+{
+  "name": "Lector",
+  "short_name": "Lector",
+  "description": "Edición diaria de blogs curados",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F3EFE6",
+  "theme_color": "#F3EFE6",
+  "icons": [
+    { "src": "icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}

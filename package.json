@@ -1,0 +1,13 @@
+{
+  "name": "resa-reader",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Lector diario de blogs curado — prueba B (GitHub Pages + Action)",
+  "scripts": {
+    "edicion": "node scripts/edicion.js",
+    "ver": "node scripts/servir-local.js"
+  },
+  "dependencies": {
+    "fast-xml-parser": "^5.12.1"
+  }
+}

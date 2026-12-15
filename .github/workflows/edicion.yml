@@ -1,0 +1,51 @@
+# La edición diaria del lector.
+# Corre sola todos los días a las 6:30 de Lima (11:30 UTC; Perú no cambia de hora)
+# y también a mano: pestaña Actions → "Edición diaria" → "Run workflow".
+# GitHub no garantiza el minuto exacto: el horario fijo suele arrancar con 5 a 30 min de atraso.
+
+name: Edición diaria
+
+on:
+  schedule:
+    - cron: '30 11 * * *'
+  workflow_dispatch:
+
+# Permiso para hacer commit de los datos nuevos con el token propio de GitHub (sin secrets).
+permissions:
+  contents: write
+
+# Si se dispara a mano mientras corre la automática, la segunda espera en vez de pisarla.
+concurrency:
+  group: edicion
+  cancel-in-progress: false
+
+jobs:
+  edicion:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Bajar el repositorio
+        uses: actions/checkout@v4
+
+      - name: Preparar Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 24
+
+      - name: Instalar dependencias
+        run: npm ci
+
+      - name: Traer la edición
+        run: node scripts/edicion.js
+
+      - name: Guardar la edición (commit)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos docs/data
+          if git diff --staged --quiet; then
+            echo "Sin artículos nuevos: no hay nada que guardar."
+          else
+            git commit -m "Edición $(TZ=America/Lima date +%F)"
+            git push
+          fi

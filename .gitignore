@@ -1,0 +1,5 @@
+node_modules/
+.npm-cache/
+*.tmp
+# Registro de limpieza: tiene nombres y rutas de esta PC, y el repo es público.
+CLEANUP.md

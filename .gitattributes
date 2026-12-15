@@ -1,0 +1,3 @@
+# Fines de línea siempre LF (formato Unix), en esta PC y en la Action de GitHub.
+# Sin esto, Git en Windows los convierte a CRLF y cada edición "cambia" todas las líneas.
+* text=auto eol=lf

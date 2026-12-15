@@ -1,0 +1,80 @@
+{
+  "_ayuda": "Fuentes del lector. Para sumar un blog, copiá un bloque y cambiá id/nombre/url/color. 'activo:false' lo apaga sin borrarlo. 'excluir' descarta artículos cuya URL contenga alguno de esos textos. Para un blog sin feed: tipo:'portada', url de la portada y 'patron' (regex de las URLs de artículos).",
+  "maxDiasAntiguedad": 7,
+  "feeds": [
+    {
+      "id": "itsnicethat",
+      "nombre": "It's Nice That",
+      "url": "https://www.itsnicethat.com/articles.rss",
+      "color": "#E63946",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "colossal",
+      "nombre": "Colossal",
+      "url": "https://www.thisiscolossal.com/feed/",
+      "color": "#E0A526",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "80level",
+      "nombre": "80 Level",
+      "url": "https://80.lv/feed/",
+      "color": "#7B4CE0",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "blendernation",
+      "nombre": "Blender Nation",
+      "url": "https://feeds.feedburner.com/Blendernation",
+      "color": "#F07B2A",
+      "activo": true,
+      "excluir": []
+    },
+    {
+      "id": "creativebloq",
+      "nombre": "Creative Bloq",
+      "url": "https://www.creativebloq.com/feeds.xml",
+      "color": "#0FA37F",
+      "activo": true,
+      "excluir": [
+        "/deals/",
+        "/buying-guides/"
+      ]
+    },
+    {
+      "id": "cgchannel",
+      "nombre": "CG Channel",
+      "url": "https://www.cgchannel.com/feed/",
+      "color": "#3A86FF",
+      "activo": true,
+      "excluir": [],
+      "nota": "4 dic 2026: el feed responde pero está congelado en sep 2024; con maxDiasAntiguedad no aporta nada hasta encontrar otro feed."
+    },
+    {
+      "id": "lwlies",
+      "nombre": "Little White Lies",
+      "url": "https://www.lwlies.com/",
+      "color": "#1B998B",
+      "activo": true,
+      "excluir": [],
+      "nota": "Sin feed usable (redirige a sí mismo, 4 dic 2026): se lee la portada.",
+      "tipo": "portada",
+      "patron": "^https://www\\.lwlies\\.com/(reviews|features|interviews|this-just-in|deep-cuts|in-praise-of|festivals)/[^/?#]+$"
+    },
+    {
+      "id": "brandnew",
+      "nombre": "Brand New",
+      "url": "https://www.underconsideration.com/brandnew/",
+      "color": "#D81E5B",
+      "activo": true,
+      "excluir": [],
+      "nota": "Feed con error 500 (4 dic 2026): se lee la portada. Sin resumen: el texto es para suscriptores.",
+      "tipo": "portada",
+      "patron": "^https://www\\.underconsideration\\.com/brandnew/archives/[a-z0-9_]+\\.php$"
+    }
+  ]
+}

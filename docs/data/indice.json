@@ -1,0 +1,118 @@
+{
+ "generado": "2026-12-06T23:57:25.481Z",
+ "ultimaEdicion": "2026-12-06",
+ "dias": [
+  {
+   "fecha": "2026-12-06",
+   "n": 88
+  }
+ ],
+ "feeds": [
+  {
+   "id": "itsnicethat",
+   "nombre": "It's Nice That",
+   "color": "#E63946",
+   "activo": true
+  },
+  {
+   "id": "colossal",
+   "nombre": "Colossal",
+   "color": "#E0A526",
+   "activo": true
+  },
+  {
+   "id": "80level",
+   "nombre": "80 Level",
+   "color": "#7B4CE0",
+   "activo": true
+  },
+  {
+   "id": "blendernation",
+   "nombre": "Blender Nation",
+   "color": "#F07B2A",
+   "activo": true
+  },
+  {
+   "id": "creativebloq",
+   "nombre": "Creative Bloq",
+   "color": "#0FA37F",
+   "activo": true
+  },
+  {
+   "id": "cgchannel",
+   "nombre": "CG Channel",
+   "color": "#3A86FF",
+   "activo": true
+  },
+  {
+   "id": "lwlies",
+   "nombre": "Little White Lies",
+   "color": "#1B998B",
+   "activo": true
+  },
+  {
+   "id": "brandnew",
+   "nombre": "Brand New",
+   "color": "#D81E5B",
+   "activo": true
+  }
+ ],
+ "reporte": [
+  {
+   "id": "80level",
+   "ok": true,
+   "enFeed": 10,
+   "nuevos": 10,
+   "error": null
+  },
+  {
+   "id": "blendernation",
+   "ok": true,
+   "enFeed": 10,
+   "nuevos": 10,
+   "error": null
+  },
+  {
+   "id": "brandnew",
+   "ok": true,
+   "enFeed": 15,
+   "nuevos": 15,
+   "error": null
+  },
+  {
+   "id": "cgchannel",
+   "ok": true,
+   "enFeed": 0,
+   "nuevos": 0,
+   "error": null
+  },
+  {
+   "id": "colossal",
+   "ok": true,
+   "enFeed": 10,
+   "nuevos": 10,
+   "error": null
+  },
+  {
+   "id": "creativebloq",
+   "ok": true,
+   "enFeed": 21,
+   "nuevos": 21,
+   "error": null
+  },
+  {
+   "id": "itsnicethat",
+   "ok": true,
+   "enFeed": 13,
+   "nuevos": 13,
+   "error": null
+  },
+  {
+   "id": "lwlies",
+   "ok": true,
+   "enFeed": 9,
+   "nuevos": 9,
+   "error": null
+  }
+ ]
+}
