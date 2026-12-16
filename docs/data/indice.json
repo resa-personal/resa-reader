@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-16T05:54:51.759Z",
+ "generado": "2026-12-16T06:10:09.324Z",
  "ultimaEdicion": "2026-12-16",
  "dias": [
   {
    "fecha": "2026-12-16",
-   "n": 3
+   "n": 4
   },
   {
    "fecha": "2026-12-15",
@@ -71,6 +71,12 @@
    "activo": true
   },
   {
+   "id": "fashionneurosis",
+   "nombre": "Fashion Neurosis",
+   "color": "#B5179E",
+   "activo": true
+  },
+  {
    "id": "sandwich",
    "nombre": "Sandwich",
    "color": "#D4A373",
@@ -102,6 +108,13 @@
    "ok": true,
    "enFeed": 5,
    "nuevos": 0,
+   "error": null
+  },
+  {
+   "id": "fashionneurosis",
+   "ok": true,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
@@ -143,7 +156,7 @@
    "id": "pitchfork",
    "ok": true,
    "enFeed": 30,
-   "nuevos": 3,
+   "nuevos": 0,
    "error": null
   },
   {

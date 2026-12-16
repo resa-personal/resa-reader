@@ -82,6 +82,15 @@
       "excluir": []
     },
     {
+      "id": "fashionneurosis",
+      "nombre": "Fashion Neurosis",
+      "url": "https://fashionneurosis.substack.com/feed",
+      "color": "#B5179E",
+      "activo": true,
+      "excluir": [],
+      "nota": "16 dic 2026: podcast de entrevistas de Bella Freud, un episodio por semana (miércoles). Sin resumen: el feed solo trae relleno ('Follow and review us on Apple Podcasts')."
+    },
+    {
       "id": "sandwich",
       "nombre": "Sandwich",
       "url": "https://www.sandwichmagazine.com/fillings?format=rss",

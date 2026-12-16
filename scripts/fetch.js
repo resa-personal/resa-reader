@@ -72,6 +72,11 @@ function resumir(html, titulo) {
     .replace(/\s*Become a [\w ]{1,40} Member today[^.]*\.?/i, '')
     // Blender Nation termina cada resumen con el link "Source".
     .replace(/\s+Source\s*$/i, '')
+    // Relleno de Substack (visto en Fashion Neurosis, 16 dic 2026): la lista "Follow and review
+    // us on Apple Podcasts · Follow and rate us on Spotify…" y el pedido de suscripción. Si no
+    // queda nada, la nota va sin resumen (mejor que mostrar el relleno).
+    .replace(/^(?:\s*(?:Follow and (?:review|rate) us on|Watch and subscribe on|Listen on|Follow us on)\s+(?:Apple Podcasts|Spotify|YouTube|Instagram|TikTok)(?:\s*(?:and|,)\s*(?:Instagram|TikTok|YouTube))*\.?)+/i, '')
+    .replace(/[^.]*\bis a reader-supported publication\.[^.]*(?:subscriber|subscription)\.?/i, '')
     .replace(/\s*(Continue reading|Read more|Leer más)\b.*$/i, '')
     .replace(/\[(…|\.\.\.)\]\s*$/, '…')
     .trim();
@@ -211,12 +216,17 @@ async function leerFeed(feed, maxDias, ahora) {
     // meterían artículos de hace meses en la edición de hoy.
     if (fecha && !isNaN(fecha) && fecha.getTime() < limite) continue;
     // e-flux marca las cursivas con asteriscos de Markdown: "Peter Wollen’s *Arrows of Desire*".
-    const titulo = sinHtml(texto(it.title)).replace(/\*([^*\s][^*]*?)\*/g, '$1');
+    // Fashion Neurosis termina cada título con " | Fashion Neurosis": repite el nombre del blog,
+    // que la tarjeta ya muestra.
+    const nombreBlog = String(feed.nombre || '').replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+    const titulo = sinHtml(texto(it.title)).replace(/\*([^*\s][^*]*?)\*/g, '$1')
+      .replace(nombreBlog ? new RegExp('\\s+[|–—-]\\s+' + nombreBlog + '\\b.*$', 'i') : /$^/, '');
     out.push({
       id: normalizarUrl(link),
       url: link.trim(),
       titulo,
-      resumen: resumir(texto(it.description) || texto(it.summary) || texto(it['content:encoded']) || texto(it.content), titulo),
+      // Si la descripción queda vacía tras limpiarla (solo traía relleno), se prueba con el cuerpo.
+      resumen: resumir(texto(it.description) || texto(it.summary), titulo) || resumir(texto(it['content:encoded']) || texto(it.content), titulo),
       imagen: imagenDelItem(it, link),
       blog: feed.id,
       fecha: fecha && !isNaN(fecha) ? fecha.toISOString() : null
