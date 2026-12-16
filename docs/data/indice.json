@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-16T12:58:17.288Z",
+ "generado": "2026-12-16T13:14:58.451Z",
  "ultimaEdicion": "2026-12-16",
  "dias": [
   {
@@ -113,27 +113,27 @@
    "id": "eflux",
    "ok": true,
    "enFeed": 6,
-   "nuevos": 1,
-   "error": null
-  },
-  {
-   "id": "fashionneurosis",
-   "ok": true,
-   "enFeed": 1,
    "nuevos": 0,
    "error": null
   },
   {
+   "id": "fashionneurosis",
+   "ok": false,
+   "enFeed": 0,
+   "nuevos": 0,
+   "error": "HTTP 403"
+  },
+  {
    "id": "huck",
    "ok": true,
-   "enFeed": 1,
-   "nuevos": 1,
+   "enFeed": 0,
+   "nuevos": 0,
    "error": null
   },
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 48,
+   "enFeed": 47,
    "nuevos": 0,
    "error": null
   },
@@ -147,8 +147,8 @@
   {
    "id": "lwlies",
    "ok": true,
-   "enFeed": 1,
-   "nuevos": 1,
+   "enFeed": 0,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -183,7 +183,7 @@
    "id": "wepresent",
    "ok": true,
    "enFeed": 3,
-   "nuevos": 3,
+   "nuevos": 0,
    "error": null
   }
  ]
