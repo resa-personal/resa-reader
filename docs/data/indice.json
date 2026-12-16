@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-16T11:57:44.310Z",
+ "generado": "2026-12-16T12:58:17.288Z",
  "ultimaEdicion": "2026-12-16",
  "dias": [
   {
    "fecha": "2026-12-16",
-   "n": 7
+   "n": 13
   },
   {
    "fecha": "2026-12-15",
@@ -77,6 +77,12 @@
    "activo": true
   },
   {
+   "id": "wepresent",
+   "nombre": "WePresent",
+   "color": "#06D6A0",
+   "activo": true
+  },
+  {
    "id": "sandwich",
    "nombre": "Sandwich",
    "color": "#D4A373",
@@ -100,28 +106,28 @@
    "id": "aeon",
    "ok": true,
    "enFeed": 7,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
    "id": "eflux",
    "ok": true,
-   "enFeed": 5,
-   "nuevos": 0,
+   "enFeed": 6,
+   "nuevos": 1,
    "error": null
   },
   {
    "id": "fashionneurosis",
-   "ok": false,
-   "enFeed": 0,
+   "ok": true,
+   "enFeed": 1,
    "nuevos": 0,
-   "error": "HTTP 403"
+   "error": null
   },
   {
    "id": "huck",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
@@ -141,15 +147,15 @@
   {
    "id": "lwlies",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
    "id": "nowness",
    "ok": true,
    "enFeed": 4,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -171,6 +177,13 @@
    "ok": true,
    "enFeed": 14,
    "nuevos": 0,
+   "error": null
+  },
+  {
+   "id": "wepresent",
+   "ok": true,
+   "enFeed": 3,
+   "nuevos": 3,
    "error": null
   }
  ]

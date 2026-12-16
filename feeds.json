@@ -91,6 +91,15 @@
       "nota": "16 dic 2026: podcast de entrevistas de Bella Freud, un episodio por semana (miércoles). Sin resumen: el feed solo trae relleno ('Follow and review us on Apple Podcasts')."
     },
     {
+      "id": "wepresent",
+      "nombre": "WePresent",
+      "url": "https://wepresent.wetransfer.com/rss",
+      "color": "#06D6A0",
+      "activo": true,
+      "excluir": [],
+      "nota": "16 dic 2026: el feed solo muestra las últimas 3 notas; con la corrida cada hora alcanza."
+    },
+    {
       "id": "sandwich",
       "nombre": "Sandwich",
       "url": "https://www.sandwichmagazine.com/fillings?format=rss",
