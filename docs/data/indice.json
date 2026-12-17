@@ -1,7 +1,11 @@
 {
- "generado": "2026-12-17T04:59:20.858Z",
- "ultimaEdicion": "2026-12-16",
+ "generado": "2026-12-17T05:55:59.501Z",
+ "ultimaEdicion": "2026-12-17",
  "dias": [
+  {
+   "fecha": "2026-12-17",
+   "n": 3
+  },
   {
    "fecha": "2026-12-16",
    "n": 25
@@ -112,7 +116,7 @@
   {
    "id": "eflux",
    "ok": true,
-   "enFeed": 7,
+   "enFeed": 6,
    "nuevos": 0,
    "error": null
   },
@@ -162,7 +166,7 @@
    "id": "pitchfork",
    "ok": true,
    "enFeed": 30,
-   "nuevos": 0,
+   "nuevos": 3,
    "error": null
   },
   {

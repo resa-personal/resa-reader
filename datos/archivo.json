@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-16",
+ "ultimaEdicion": "2026-12-17",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -2058,6 +2058,39 @@
    "fecha": "2026-12-17T02:00:25.000Z",
    "edicion": "2026-12-16",
    "traido": "2026-12-17T02:57:54.120Z"
+  },
+  "https://pitchfork.com/reviews/albums/ween-boognish-provides": {
+   "id": "https://pitchfork.com/reviews/albums/ween-boognish-provides",
+   "url": "https://pitchfork.com/reviews/albums/ween-boognish-provides/",
+   "titulo": "Boognish Provides",
+   "resumen": "Ween continue a year of archival releases with a live compilation from the Chocolate & Cheese tour. This 2xLP selection showcases their striking musicianship and uncanny pop sensibilities.",
+   "imagen": "https://media.pitchfork.com/photos/6b22bce190c64fc05daacce4/master/pass/Ween%20Boognish%20Provides.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-17T05:02:00.000Z",
+   "edicion": "2026-12-17",
+   "traido": "2026-12-17T05:55:54.815Z"
+  },
+  "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos": {
+   "id": "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos",
+   "url": "https://pitchfork.com/reviews/albums/yuma-koda-amid-kinos/",
+   "titulo": "Amid Kinos",
+   "resumen": "Fusing jazz, ambient, downtempo, and neo-classical, the Japanese composer’s debut album is like the arthouse films from his father’s independent cinema: richly layered and transporting.",
+   "imagen": "https://media.pitchfork.com/photos/6b21948fcf1e42fc5a422def/master/pass/Yuma%20Koda%20-%20Amid%20Kinos.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-17T05:01:00.000Z",
+   "edicion": "2026-12-17",
+   "traido": "2026-12-17T05:55:54.815Z"
+  },
+  "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart": {
+   "id": "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart",
+   "url": "https://pitchfork.com/reviews/albums/superfan-my-piledriver-heart/",
+   "titulo": "My Piledriver Heart",
+   "resumen": "TK",
+   "imagen": "https://media.pitchfork.com/photos/6b22b38a8b80b1c3f5f9675b/master/pass/Superfan%20-%20My%20Piledriver%20Heart%20album%20art.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-17T05:00:00.000Z",
+   "edicion": "2026-12-17",
+   "traido": "2026-12-17T05:55:54.815Z"
   }
  },
  "descartados": {
