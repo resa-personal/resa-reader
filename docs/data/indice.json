@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-17T10:56:37.778Z",
+ "generado": "2026-12-17T11:54:19.368Z",
  "ultimaEdicion": "2026-12-17",
  "dias": [
   {
    "fecha": "2026-12-17",
-   "n": 3
+   "n": 5
   },
   {
    "fecha": "2026-12-16",
@@ -110,7 +110,7 @@
    "id": "aeon",
    "ok": true,
    "enFeed": 7,
-   "nuevos": 0,
+   "nuevos": 2,
    "error": null
   },
   {
@@ -144,7 +144,7 @@
   {
    "id": "itsnicethat",
    "ok": true,
-   "enFeed": 8,
+   "enFeed": 7,
    "nuevos": 0,
    "error": null
   },
