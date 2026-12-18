@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-17",
+ "ultimaEdicion": "2026-12-18",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -2267,6 +2267,39 @@
    "fecha": "2026-12-17T22:53:41.000Z",
    "edicion": "2026-12-17",
    "traido": "2026-12-17T23:45:13.814Z"
+  },
+  "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux": {
+   "id": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux",
+   "url": "https://pitchfork.com/reviews/albums/cameron-winter-dave-harrington-heavy-metal-redux/",
+   "titulo": "Heavy Metal Redux",
+   "resumen": "Mysteriously furnished with the stems to Winter’s 2024 album, the Darkside guitarist channeled a stretch of late-night mischief-making into this semi-authorized bootleg of loosey-goosey dubs.",
+   "imagen": "https://media.pitchfork.com/photos/6b23dd427625c8d9c8ae577b/master/pass/Cameron%20Winter%20+%20Dave%20Harrington%20-%20Heavy%20Metal%20Redux.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-18T05:02:00.000Z",
+   "edicion": "2026-12-18",
+   "traido": "2026-12-18T05:55:18.575Z"
+  },
+  "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be": {
+   "id": "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be",
+   "url": "https://pitchfork.com/reviews/albums/nowhere-else-to-be-nowhere-else-to-be/",
+   "titulo": "nowhere else to be",
+   "resumen": "The enigmatic Canadian duo makes a splash on its ambitious and meticulously crafted debut, calling back to two decades of indie rock classics.",
+   "imagen": "https://media.pitchfork.com/photos/6b240fe644efb73147d834c8/master/pass/nowhere%20else%20to%20be%20nowhere%20else%20to%20be.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-18T05:01:00.000Z",
+   "edicion": "2026-12-18",
+   "traido": "2026-12-18T05:55:18.575Z"
+  },
+  "https://pitchfork.com/reviews/albums/joyce-wrice-machiko": {
+   "id": "https://pitchfork.com/reviews/albums/joyce-wrice-machiko",
+   "url": "https://pitchfork.com/reviews/albums/joyce-wrice-machiko/",
+   "titulo": "MACHIKO",
+   "resumen": "The California singer’s second album communicates the newfound luxury of self-understanding with plush R&B productions that feel modern yet classically sophisticated.",
+   "imagen": "https://media.pitchfork.com/photos/6b2403c585429d4708d2e8ca/master/pass/Joyce%20Wrice%20-%20MACHIKO%20album%20art.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-18T05:00:00.000Z",
+   "edicion": "2026-12-18",
+   "traido": "2026-12-18T05:55:18.575Z"
   }
  },
  "descartados": {

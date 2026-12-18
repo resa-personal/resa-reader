@@ -1,7 +1,11 @@
 {
- "generado": "2026-12-18T04:59:33.260Z",
- "ultimaEdicion": "2026-12-17",
+ "generado": "2026-12-18T05:55:22.984Z",
+ "ultimaEdicion": "2026-12-18",
  "dias": [
+  {
+   "fecha": "2026-12-18",
+   "n": 3
+  },
   {
    "fecha": "2026-12-17",
    "n": 19
@@ -166,7 +170,7 @@
    "id": "pitchfork",
    "ok": true,
    "enFeed": 30,
-   "nuevos": 0,
+   "nuevos": 3,
    "error": null
   },
   {
