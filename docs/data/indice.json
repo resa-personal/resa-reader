@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-18T14:58:18.656Z",
+ "generado": "2026-12-18T15:51:25.517Z",
  "ultimaEdicion": "2026-12-18",
  "dias": [
   {
    "fecha": "2026-12-18",
-   "n": 11
+   "n": 14
   },
   {
    "fecha": "2026-12-17",
@@ -120,8 +120,8 @@
   {
    "id": "eflux",
    "ok": true,
-   "enFeed": 5,
-   "nuevos": 0,
+   "enFeed": 6,
+   "nuevos": 1,
    "error": null
   },
   {
@@ -141,8 +141,8 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 44,
-   "nuevos": 0,
+   "enFeed": 45,
+   "nuevos": 1,
    "error": null
   },
   {
