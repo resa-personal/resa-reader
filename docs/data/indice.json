@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-19T13:00:38.312Z",
+ "generado": "2026-12-19T13:52:26.098Z",
  "ultimaEdicion": "2026-12-19",
  "dias": [
   {
    "fecha": "2026-12-19",
-   "n": 1
+   "n": 2
   },
   {
    "fecha": "2026-12-18",
@@ -130,10 +130,10 @@
   },
   {
    "id": "fashionneurosis",
-   "ok": false,
-   "enFeed": 0,
+   "ok": true,
+   "enFeed": 1,
    "nuevos": 0,
-   "error": "HTTP 403"
+   "error": null
   },
   {
    "id": "huck",
@@ -146,7 +146,7 @@
    "id": "inverse",
    "ok": true,
    "enFeed": 43,
-   "nuevos": 0,
+   "nuevos": 1,
    "error": null
   },
   {
