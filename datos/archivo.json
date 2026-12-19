@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-18",
+ "ultimaEdicion": "2026-12-19",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -2553,6 +2553,17 @@
    "fecha": "2026-12-19T01:30:25.000Z",
    "edicion": "2026-12-18",
    "traido": "2026-12-19T02:04:41.021Z"
+  },
+  "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower": {
+   "id": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower",
+   "url": "https://pitchfork.com/reviews/albums/joanne-robertson-wildflower/",
+   "titulo": "Wildflower",
+   "resumen": "On a new vinyl reissue of a 2016 album, the British singer-songwriter and Dean Blunt associate plumbs the murkier depths of her mysterious style.",
+   "imagen": "https://media.pitchfork.com/photos/6b22dd715c99273ca0539f79/master/pass/Joanne%20Robertson%20-%20Wildflower%20album%20art.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-19T05:00:00.000Z",
+   "edicion": "2026-12-19",
+   "traido": "2026-12-19T05:49:57.224Z"
   }
  },
  "descartados": {
