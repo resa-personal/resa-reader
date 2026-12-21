@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-21T20:57:03.852Z",
+ "generado": "2026-12-21T21:53:48.754Z",
  "ultimaEdicion": "2026-12-21",
  "dias": [
   {
@@ -138,10 +138,10 @@
   },
   {
    "id": "fashionneurosis",
-   "ok": true,
-   "enFeed": 1,
+   "ok": false,
+   "enFeed": 0,
    "nuevos": 0,
-   "error": null
+   "error": "HTTP 403"
   },
   {
    "id": "huck",
@@ -153,8 +153,8 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 46,
-   "nuevos": 1,
+   "enFeed": 45,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -182,7 +182,7 @@
    "id": "pitchfork",
    "ok": true,
    "enFeed": 30,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
