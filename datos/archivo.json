@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-20",
+ "ultimaEdicion": "2026-12-21",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -2718,6 +2718,17 @@
    "fecha": "2026-12-20T23:00:24.000Z",
    "edicion": "2026-12-20",
    "traido": "2026-12-20T23:51:11.432Z"
+  },
+  "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep": {
+   "id": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep",
+   "url": "https://pitchfork.com/reviews/albums/xaviersobased-mo-control-aka-moken-trol-ep/",
+   "titulo": "Mo Control aka Moken Trol EP",
+   "resumen": "On a brief EP following his major label debut, the New York rapper revisits the unhinged sound of his early work with newfound ferocity and paranoia.",
+   "imagen": "https://media.pitchfork.com/photos/6b2582f30b097c804baab050/master/pass/xaviersobased%20Mo%20Control%20aka%20Moken%20Trol.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-21T05:00:00.000Z",
+   "edicion": "2026-12-21",
+   "traido": "2026-12-21T05:14:12.109Z"
   }
  },
  "descartados": {
