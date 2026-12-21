@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-21T09:17:50.279Z",
+ "generado": "2026-12-21T11:03:28.819Z",
  "ultimaEdicion": "2026-12-21",
  "dias": [
   {
    "fecha": "2026-12-21",
-   "n": 1
+   "n": 4
   },
   {
    "fecha": "2026-12-20",
@@ -126,7 +126,7 @@
    "id": "aeon",
    "ok": true,
    "enFeed": 7,
-   "nuevos": 0,
+   "nuevos": 2,
    "error": null
   },
   {
@@ -146,8 +146,8 @@
   {
    "id": "huck",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
@@ -160,7 +160,7 @@
   {
    "id": "itsnicethat",
    "ok": true,
-   "enFeed": 7,
+   "enFeed": 1,
    "nuevos": 0,
    "error": null
   },
