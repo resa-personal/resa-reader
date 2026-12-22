@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-22T01:23:03.750Z",
+ "generado": "2026-12-22T03:04:38.459Z",
  "ultimaEdicion": "2026-12-21",
  "dias": [
   {
    "fecha": "2026-12-21",
-   "n": 18
+   "n": 19
   },
   {
    "fecha": "2026-12-20",
@@ -133,7 +133,7 @@
    "id": "eflux",
    "ok": true,
    "enFeed": 6,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -154,7 +154,7 @@
    "id": "inverse",
    "ok": true,
    "enFeed": 44,
-   "nuevos": 0,
+   "nuevos": 1,
    "error": null
   },
   {
@@ -201,10 +201,10 @@
   },
   {
    "id": "wepresent",
-   "ok": true,
+   "ok": false,
    "enFeed": 0,
    "nuevos": 0,
-   "error": null
+   "error": "HTTP 404"
   }
  ]
 }
