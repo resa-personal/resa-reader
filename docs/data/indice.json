@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-22T19:10:01.998Z",
+ "generado": "2026-12-22T19:59:51.459Z",
  "ultimaEdicion": "2026-12-22",
  "dias": [
   {
    "fecha": "2026-12-22",
-   "n": 13
+   "n": 15
   },
   {
    "fecha": "2026-12-21",
@@ -157,8 +157,8 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 45,
-   "nuevos": 1,
+   "enFeed": 47,
+   "nuevos": 2,
    "error": null
   },
   {
@@ -199,8 +199,8 @@
   {
    "id": "thefader",
    "ok": true,
-   "enFeed": 15,
-   "nuevos": 1,
+   "enFeed": 14,
+   "nuevos": 0,
    "error": null
   },
   {
