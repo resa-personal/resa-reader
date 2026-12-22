@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-21",
+ "ultimaEdicion": "2026-12-22",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -2927,6 +2927,17 @@
    "fecha": "2026-12-21T18:05:33.000Z",
    "edicion": "2026-12-21",
    "traido": "2026-12-22T03:04:33.357Z"
+  },
+  "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo": {
+   "id": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo",
+   "url": "https://pitchfork.com/reviews/albums/girl-ultra-rrromeo/",
+   "titulo": "RRRomeo",
+   "resumen": "The Mexican singer’s latest release, co-produced with Chromeo, is a manifesto on desire that combines moody, funk-infused pop with tales of hookups and fantasies.",
+   "imagen": "https://media.pitchfork.com/photos/6b24213a68dfde3444e4fa03/master/pass/Girl%20Ultra-Rrromeo%202.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-22T05:00:00.000Z",
+   "edicion": "2026-12-22",
+   "traido": "2026-12-22T05:04:58.309Z"
   }
  },
  "descartados": {
