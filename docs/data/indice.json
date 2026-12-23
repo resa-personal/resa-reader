@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-22T23:50:12.382Z",
+ "generado": "2026-12-23T01:24:09.311Z",
  "ultimaEdicion": "2026-12-22",
  "dias": [
   {
@@ -136,7 +136,7 @@
   {
    "id": "eflux",
    "ok": true,
-   "enFeed": 6,
+   "enFeed": 5,
    "nuevos": 0,
    "error": null
   },
