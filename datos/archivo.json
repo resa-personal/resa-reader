@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-22",
+ "ultimaEdicion": "2026-12-23",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -3103,6 +3103,17 @@
    "fecha": "2026-12-22T21:29:46.000Z",
    "edicion": "2026-12-22",
    "traido": "2026-12-22T21:52:17.847Z"
+  },
+  "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life": {
+   "id": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life",
+   "url": "https://pitchfork.com/reviews/albums/matilda-tjader-shelf-life/",
+   "titulo": "Shelf Life",
+   "resumen": "The Swedish multidisciplinary artist’s latest work is a prescient and elegiac album about consumerism that plays like an anarchist poetry reading hosted by compulsive shoppers.",
+   "imagen": "https://media.pitchfork.com/photos/6b2953c807c244649377d6f5/master/pass/Matilda%20Tja%CC%88der%20Shelf%20Life.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-23T05:00:00.000Z",
+   "edicion": "2026-12-23",
+   "traido": "2026-12-23T05:05:18.229Z"
   }
  },
  "descartados": {
