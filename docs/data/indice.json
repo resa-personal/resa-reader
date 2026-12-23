@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-23T13:17:46.853Z",
+ "generado": "2026-12-23T15:05:11.392Z",
  "ultimaEdicion": "2026-12-23",
  "dias": [
   {
    "fecha": "2026-12-23",
-   "n": 5
+   "n": 6
   },
   {
    "fecha": "2026-12-22",
@@ -141,7 +141,7 @@
    "id": "eflux",
    "ok": true,
    "enFeed": 6,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -161,8 +161,8 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 44,
-   "nuevos": 0,
+   "enFeed": 45,
+   "nuevos": 1,
    "error": null
   },
   {
@@ -190,7 +190,7 @@
    "id": "pitchfork",
    "ok": true,
    "enFeed": 30,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
