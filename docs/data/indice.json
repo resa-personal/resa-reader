@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-24T11:56:55.843Z",
+ "generado": "2026-12-24T13:17:32.896Z",
  "ultimaEdicion": "2026-12-24",
  "dias": [
   {
    "fecha": "2026-12-24",
-   "n": 2
+   "n": 3
   },
   {
    "fecha": "2026-12-23",
@@ -186,8 +186,8 @@
   {
    "id": "nowness",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
