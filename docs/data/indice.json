@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T19:52:52.509Z",
+ "generado": "2026-12-25T20:52:24.837Z",
  "ultimaEdicion": "2026-12-25",
  "dias": [
   {
@@ -169,8 +169,8 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 42,
-   "nuevos": 1,
+   "enFeed": 41,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -197,7 +197,7 @@
   {
    "id": "pitchfork",
    "ok": true,
-   "enFeed": 21,
+   "enFeed": 20,
    "nuevos": 0,
    "error": null
   },
@@ -211,7 +211,7 @@
   {
    "id": "thefader",
    "ok": true,
-   "enFeed": 6,
+   "enFeed": 5,
    "nuevos": 0,
    "error": null
   },
