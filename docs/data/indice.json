@@ -1,6 +1,6 @@
 {
- "generado": "2026-12-25T04:07:16.675Z",
- "ultimaEdicion": "2026-12-24",
+ "generado": "2026-12-25T05:10:21.694Z",
+ "ultimaEdicion": "2026-12-25",
  "dias": [
   {
    "fecha": "2026-12-24",
@@ -193,7 +193,7 @@
   {
    "id": "pitchfork",
    "ok": true,
-   "enFeed": 28,
+   "enFeed": 25,
    "nuevos": 0,
    "error": null
   },
