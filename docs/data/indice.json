@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-25T11:52:43.565Z",
+ "generado": "2026-12-25T13:08:20.822Z",
  "ultimaEdicion": "2026-12-25",
  "dias": [
   {
@@ -165,7 +165,7 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 44,
+   "enFeed": 43,
    "nuevos": 0,
    "error": null
   },
@@ -193,7 +193,7 @@
   {
    "id": "pitchfork",
    "ok": true,
-   "enFeed": 25,
+   "enFeed": 24,
    "nuevos": 0,
    "error": null
   },
