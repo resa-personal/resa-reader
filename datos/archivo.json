@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-25",
+ "ultimaEdicion": "2026-12-26",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -3422,6 +3422,17 @@
    "fecha": "2026-12-25T19:00:25.000Z",
    "edicion": "2026-12-25",
    "traido": "2026-12-25T19:52:47.603Z"
+  },
+  "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition": {
+   "id": "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition",
+   "url": "https://pitchfork.com/reviews/albums/sebadoh-harmacy-30th-anniversary-expanded-edition/",
+   "titulo": "Harmacy (30th Anniversary Expanded Edition)",
+   "resumen": "Conceived in hope of a mainstream breakthrough, the indie rock band’s intimate and messy 1996 album gets the reissue treatment with a bonus disc of alternative takes and live recordings.",
+   "imagen": "https://media.pitchfork.com/photos/6b29552c78625bc9c1f7480a/master/pass/Sebadoh%20Harmacy%20(30th%20Anniversary%20Expanded%20Edition).jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-26T05:00:00.000Z",
+   "edicion": "2026-12-26",
+   "traido": "2026-12-26T05:53:27.009Z"
   }
  },
  "descartados": {
