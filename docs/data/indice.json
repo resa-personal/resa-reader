@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-26T08:55:32.885Z",
+ "generado": "2026-12-26T09:51:37.154Z",
  "ultimaEdicion": "2026-12-26",
  "dias": [
   {
@@ -158,10 +158,10 @@
   },
   {
    "id": "fashionneurosis",
-   "ok": false,
+   "ok": true,
    "enFeed": 0,
    "nuevos": 0,
-   "error": "HTTP 403"
+   "error": null
   },
   {
    "id": "huck",
