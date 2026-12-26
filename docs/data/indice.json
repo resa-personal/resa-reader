@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-26T20:50:02.402Z",
+ "generado": "2026-12-26T21:47:41.443Z",
  "ultimaEdicion": "2026-12-26",
  "dias": [
   {
    "fecha": "2026-12-26",
-   "n": 5
+   "n": 6
   },
   {
    "fecha": "2026-12-25",
@@ -173,8 +173,8 @@
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 39,
-   "nuevos": 0,
+   "enFeed": 40,
+   "nuevos": 1,
    "error": null
   },
   {
