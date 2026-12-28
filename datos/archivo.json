@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-27",
+ "ultimaEdicion": "2026-12-28",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -3576,6 +3576,17 @@
    "fecha": "2026-12-27T22:46:28.000Z",
    "edicion": "2026-12-27",
    "traido": "2026-12-27T22:50:14.307Z"
+  },
+  "https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room": {
+   "id": "https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room",
+   "url": "https://pitchfork.com/reviews/albums/claire-rousay-martyna-basta-hotel-room/",
+   "titulo": "hotel room",
+   "resumen": "Two artists with similarly gauzy, atmospheric styles find common ground in hushed ambient music woven from whispers, field recordings, and zither.",
+   "imagen": "https://media.pitchfork.com/photos/6b2031242a044feee2cc35e1/master/pass/claire%20rousay%20&%20Martyna%20Basta%20-%20Hotel%20Room.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-28T05:00:00.000Z",
+   "edicion": "2026-12-28",
+   "traido": "2026-12-28T05:28:49.966Z"
   }
  },
  "descartados": {
