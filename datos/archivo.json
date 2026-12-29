@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-28",
+ "ultimaEdicion": "2026-12-29",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -3642,6 +3642,17 @@
    "fecha": "2026-12-28T20:23:06.000Z",
    "edicion": "2026-12-28",
    "traido": "2026-12-28T20:55:33.297Z"
+  },
+  "https://pitchfork.com/reviews/personal-trainer-human-assholes": {
+   "id": "https://pitchfork.com/reviews/personal-trainer-human-assholes",
+   "url": "https://pitchfork.com/reviews/personal-trainer-human-assholes/",
+   "titulo": "Human Assholes",
+   "resumen": "The Amsterdam indie rockers’ third album packs jittery energy and extra musical flair into Willem Smit’s stories of everyman uncertainty and triumph.",
+   "imagen": "https://media.pitchfork.com/photos/6b29814df632ce00d438094c/master/pass/Personal%20Trainer%20-%20Human%20Assholes.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-29T05:00:00.000Z",
+   "edicion": "2026-12-29",
+   "traido": "2026-12-29T06:38:55.498Z"
   }
  },
  "descartados": {
