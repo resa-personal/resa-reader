@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-29T14:15:32.296Z",
+ "generado": "2026-12-29T15:07:14.816Z",
  "ultimaEdicion": "2026-12-29",
  "dias": [
   {
    "fecha": "2026-12-29",
-   "n": 2
+   "n": 4
   },
   {
    "fecha": "2026-12-28",
@@ -178,15 +178,15 @@
   {
    "id": "huck",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
    "id": "inverse",
    "ok": true,
    "enFeed": 33,
-   "nuevos": 1,
+   "nuevos": 0,
    "error": null
   },
   {
@@ -199,8 +199,8 @@
   {
    "id": "lwlies",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
