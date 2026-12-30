@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-30T15:08:54.992Z",
+ "generado": "2026-12-30T16:00:36.658Z",
  "ultimaEdicion": "2026-12-30",
  "dias": [
   {
@@ -182,14 +182,14 @@
   {
    "id": "huck",
    "ok": true,
-   "enFeed": 1,
-   "nuevos": 1,
+   "enFeed": 0,
+   "nuevos": 0,
    "error": null
   },
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 30,
+   "enFeed": 29,
    "nuevos": 0,
    "error": null
   },
@@ -231,7 +231,7 @@
   {
    "id": "thefader",
    "ok": true,
-   "enFeed": 3,
+   "enFeed": 1,
    "nuevos": 0,
    "error": null
   },
