@@ -1,10 +1,10 @@
 {
- "generado": "2026-12-30T14:16:05.967Z",
+ "generado": "2026-12-30T15:08:54.992Z",
  "ultimaEdicion": "2026-12-30",
  "dias": [
   {
    "fecha": "2026-12-30",
-   "n": 2
+   "n": 3
   },
   {
    "fecha": "2026-12-29",
@@ -182,15 +182,15 @@
   {
    "id": "huck",
    "ok": true,
-   "enFeed": 0,
-   "nuevos": 0,
+   "enFeed": 1,
+   "nuevos": 1,
    "error": null
   },
   {
    "id": "inverse",
    "ok": true,
-   "enFeed": 31,
-   "nuevos": 1,
+   "enFeed": 30,
+   "nuevos": 0,
    "error": null
   },
   {
