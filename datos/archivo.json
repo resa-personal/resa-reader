@@ -1,6 +1,6 @@
 {
  "version": 1,
- "ultimaEdicion": "2026-12-29",
+ "ultimaEdicion": "2026-12-30",
  "articulos": {
   "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226": {
    "id": "https://itsnicethat.com/articles/weekend-type-central-avenue-next-typography-graphic-design-project-031226",
@@ -3741,6 +3741,17 @@
    "fecha": "2026-12-29T23:00:25.000Z",
    "edicion": "2026-12-29",
    "traido": "2026-12-29T23:50:07.666Z"
+  },
+  "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster": {
+   "id": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster",
+   "url": "https://pitchfork.com/reviews/albums/fucked-up-year-of-the-rooster/",
+   "titulo": "Year of the Rooster",
+   "resumen": "The final chapter of the Canadian punks’ Zodiac series contains the most anthemic, feral, and downright beautiful music they’ve ever made—a fitting grand finale to the extravagant, ambitious project.",
+   "imagen": "https://media.pitchfork.com/photos/6b255f040b097c804baab006/master/pass/Fucked%20up-year%20of%20the%20rooster.jpg",
+   "blog": "pitchfork",
+   "fecha": "2026-12-30T05:00:00.000Z",
+   "edicion": "2026-12-30",
+   "traido": "2026-12-30T05:11:55.698Z"
   }
  },
  "descartados": {
