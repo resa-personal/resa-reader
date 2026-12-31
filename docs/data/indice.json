@@ -1,5 +1,5 @@
 {
- "generado": "2026-12-31T10:59:19.510Z",
+ "generado": "2026-12-31T11:55:49.488Z",
  "ultimaEdicion": "2026-12-31",
  "dias": [
   {
@@ -161,7 +161,7 @@
   {
    "id": "aeon",
    "ok": true,
-   "enFeed": 2,
+   "enFeed": 0,
    "nuevos": 0,
    "error": null
   },
