@@ -1,10 +1,10 @@
 {
- "generado": "2027-01-01T14:08:25.163Z",
+ "generado": "2027-01-01T15:00:39.072Z",
  "ultimaEdicion": "2027-01-01",
  "dias": [
   {
    "fecha": "2027-01-01",
-   "n": 1
+   "n": 3
   },
   {
    "fecha": "2026-12-31",
@@ -225,8 +225,8 @@
   {
    "id": "pitchfork",
    "ok": true,
-   "enFeed": 15,
-   "nuevos": 0,
+   "enFeed": 16,
+   "nuevos": 1,
    "error": null
   },
   {
