@@ -1,7 +1,11 @@
 {
- "generado": "2027-01-01T13:12:08.771Z",
+ "generado": "2027-01-01T14:08:25.163Z",
  "ultimaEdicion": "2027-01-01",
  "dias": [
+  {
+   "fecha": "2027-01-01",
+   "n": 1
+  },
   {
    "fecha": "2026-12-31",
    "n": 7
@@ -194,7 +198,7 @@
    "id": "inverse",
    "ok": true,
    "enFeed": 26,
-   "nuevos": 0,
+   "nuevos": 1,
    "error": null
   },
   {
